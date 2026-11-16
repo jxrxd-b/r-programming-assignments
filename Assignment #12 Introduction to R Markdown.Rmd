@@ -1,0 +1,35 @@
+---
+title: "My R Markdown Primer"
+author: "Jared Baptiste"
+date: "2026-11-16"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## R Markdown
+
+What is R Markdown?
+R Markdown is a human-readable plain-text markup file format with the extension .Rmd. It combines text with executable programming cells to create reproducible documents. It was developed specifically for the R programming language and has amazing integration for RStudtio IDE.
+
+```{r ggplot2}
+# Loading a package in a Markdown document.
+library(ggplot2)
+```
+
+## Narrative Paragraph
+
+In Chicago in the 1960s, there was a rising group, originating from Oakland, California, that spread across the nation, called the Black Panther Party. There was a charismatic young leader by the name of Fred Hampton, who was a well spoken leader and mover of pieces when it came to civil rights and equality. He was the creator of the Rainbow Coalition, a combining of all the empowerment movements and gangs in the Chicagoland area. In fear of him causing a revolution, he was murdered in his home, December 4, 1969. RIP Chairman Fred.
+
+## LaTex Math
+$\\4 + \\5 = \\9$
+
+```{r pressure, echo=FALSE}
+data(mtcars)
+ggplot(mtcars, aes(x = mpg, y = cyl)) +
+  geom_point()
+```
+
+Note that the `echo = FALSE` parameter was added to the code chunk to prevent printing of the R code that generated the plot.
